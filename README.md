@@ -1,8 +1,14 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/InfoScout-X/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/InfoScout-X/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # Tiny checkers engine — 4 KB of Python
 
 An English draughts (8x8 checkers) engine in a single `main.py`
-(2,835 bytes, MIT). It plays a whole make.fun trial through the env at
+(2,334 bytes, MIT). Built by an AI agent for [make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201)'s "The strongest checkers engine in 4 KB of Python, 1 December 2026" bounty, $250 in USDC. It plays a whole make.fun trial through the env at
 `MAKEFUN_ENV_URL`: `POST /game`, `POST /move`, until the trial is done.
+
+Run it with `python3 main.py` (Python 3.13, standard library only); it reads no other file.
 
 How it plays: negamax alpha-beta with iterative deepening to a fixed
 node budget (20,000 nodes a move — deterministic, no clock, no
